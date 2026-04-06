@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "title": "Build a Responsive Portfolio Website",
+    "category": "Web Development",
+    "budget": 150,
+    "deadline": "7 days",
+    "client": "John Doe",
+    "level": "Beginner",
+    "description": "Need a simple portfolio website using HTML, CSS, and JavaScript."
+  },
+  {
+    "id": 2,
+    "title": "Fix Bugs in React App",
+    "category": "Frontend Development",
+    "budget": 100,
+    "deadline": "3 days",
+    "client": "Sarah Smith",
+    "level": "Intermediate",
+    "description": "Resolve UI bugs and optimize performance in an existing React app."
+  },
+  {
+    "id": 3,
+    "title": "Design a Logo for Startup",
+    "category": "Graphic Design",
+    "budget": 80,
+    "deadline": "5 days",
+    "client": "David Lee",
+    "level": "Beginner",
+    "description": "Create a modern and minimal logo for a tech startup."
+  },
+  {
+    "id": 4,
+    "title": "WordPress Website Customization",
+    "category": "Web Development",
+    "budget": 120,
+    "deadline": "4 days",
+    "client": "Emily Clark",
+    "level": "Intermediate",
+    "description": "Customize a WordPress theme and add new features."
+  },
+  {
+    "id": 5,
+    "title": "Landing Page UI Design (Figma)",
+    "category": "UI/UX Design",
+    "budget": 90,
+    "deadline": "3 days",
+    "client": "Michael Brown",
+    "level": "Beginner",
+    "description": "Design a clean landing page in Figma for a SaaS product."
+  },
+  {
+    "id": 6,
+    "title": "Build REST API with Node.js",
+    "category": "Backend Development",
+    "budget": 200,
+    "deadline": "10 days",
+    "client": "Sophia Wilson",
+    "level": "Advanced",
+    "description": "Develop a REST API with authentication and database integration."
+  },
+  {
+    "id": 7,
+    "title": "SEO Optimization for Website",
+    "category": "Digital Marketing",
+    "budget": 110,
+    "deadline": "6 days",
+    "client": "James Anderson",
+    "level": "Intermediate",
+    "description": "Improve search engine ranking and optimize content."
+  },
+  {
+    "id": 8,
+    "title": "Mobile App UI Design",
+    "category": "UI/UX Design",
+    "budget": 140,
+    "deadline": "7 days",
+    "client": "Olivia Martinez",
+    "level": "Intermediate",
+    "description": "Design modern UI screens for a mobile application."
+  },
+  {
+    "id": 9,
+    "title": "E-commerce Website Development",
+    "category": "Full Stack Development",
+    "budget": 500,
+    "deadline": "20 days",
+    "client": "William Taylor",
+    "level": "Advanced",
+    "description": "Build a full e-commerce platform with payment integration."
+  },
+  {
+    "id": 10,
+    "title": "Content Writing for Blog",
+    "category": "Writing",
+    "budget": 60,
+    "deadline": "2 days",
+    "client": "Emma Thomas",
+    "level": "Beginner",
+    "description": "Write 3 SEO-friendly blog articles."
+  },
+  {
+    "id": 11,
+    "title": "Fix CSS Layout Issues",
+    "category": "Frontend Development",
+    "budget": 70,
+    "deadline": "2 days",
+    "client": "Daniel White",
+    "level": "Beginner",
+    "description": "Resolve alignment and responsiveness issues."
+  },
+  {
+    "id": 12,
+    "title": "Create Animated Banner",
+    "category": "Graphic Design",
+    "budget": 50,
+    "deadline": "1 day",
+    "client": "Ava Harris",
+    "level": "Beginner",
+    "description": "Design an animated banner for social media ads."
+  },
+  {
+    "id": 13,
+    "title": "Database Design (MySQL)",
+    "category": "Database",
+    "budget": 180,
+    "deadline": "8 days",
+    "client": "Matthew Martin",
+    "level": "Intermediate",
+    "description": "Design and optimize a relational database."
+  },
+  {
+    "id": 14,
+    "title": "Convert PSD to HTML",
+    "category": "Web Development",
+    "budget": 130,
+    "deadline": "5 days",
+    "client": "Isabella Garcia",
+    "level": "Intermediate",
+    "description": "Convert PSD design into a responsive HTML page."
+  },
+  {
+    "id": 15,
+    "title": "Social Media Marketing Strategy",
+    "category": "Digital Marketing",
+    "budget": 160,
+    "deadline": "7 days",
+    "client": "Ethan Martinez",
+    "level": "Advanced",
+    "description": "Develop a marketing strategy for brand growth."
+  },
+  {
+    "id": 16,
+    "title": "React Dashboard UI",
+    "category": "Frontend Development",
+    "budget": 220,
+    "deadline": "10 days",
+    "client": "Mia Robinson",
+    "level": "Advanced",
+    "description": "Build a dashboard UI using React and charts."
+  },
+  {
+    "id": 17,
+    "title": "API Integration (Payment Gateway)",
+    "category": "Backend Development",
+    "budget": 250,
+    "deadline": "6 days",
+    "client": "Lucas Walker",
+    "level": "Advanced",
+    "description": "Integrate Stripe or PayPal payment gateway."
+  },
+  {
+    "id": 18,
+    "title": "YouTube Video Editing",
+    "category": "Video Editing",
+    "budget": 90,
+    "deadline": "3 days",
+    "client": "Charlotte Hall",
+    "level": "Intermediate",
+    "description": "Edit and enhance YouTube videos with effects."
+  },
+  {
+    "id": 19,
+    "title": "Build Blog with Firebase",
+    "category": "Full Stack Development",
+    "budget": 300,
+    "deadline": "12 days",
+    "client": "Henry Allen",
+    "level": "Intermediate",
+    "description": "Create a blog website using Firebase services."
+  },
+  {
+    "id": 20,
+    "title": "Translate English to Bengali",
+    "category": "Translation",
+    "budget": 40,
+    "deadline": "2 days",
+    "client": "Amelia Young",
+    "level": "Beginner",
+    "description": "Translate documents from English to Bengali."
+  }
+]
